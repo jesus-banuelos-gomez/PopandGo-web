@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; img-src 'self' blob: data:; media-src 'self' blob:; object-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="theme-color" content="#123d35">
+<link rel="manifest" href="./business/app.webmanifest">
+<link rel="apple-touch-icon" href="./business/icon-192.png">
+<link rel="stylesheet" href="./business/style.css">
+<title>Pop and Go Business</title>
+<script src="./business/views.js"></script>
+<script src="./business/zxing.js"></script>
+<script defer src="./business/install.js"></script>
+<script type="module" src="./business/local.js"></script>
+</head>
+<body>
+<div id="offline" role="status">Preparando Business para este dispositivo…</div>
+<div id="installPanel" hidden>
+<button id="installApp">Instalar Business</button>
+<span id="installHelp" hidden>En Edge o Chrome abre el menú y elige instalar la aplicación. En Windows, si no aparece el icono, abre Aplicaciones y selecciona Crear acceso directo en el escritorio. En iPhone usa Compartir → Agregar a inicio.</span>
+</div>
+<div id="linkState" hidden></div>
+<dialog id="pairing">
+<h2 id="pairTitle"></h2>
+<p id="pairSteps"></p>
+<canvas id="pairQR" hidden></canvas>
+<details id="pairText" hidden><summary>Copiar invitación o respuesta</summary><textarea readonly id="pairOut" aria-label="Texto para compartir"></textarea><button id="pairCopy">Copiar</button></details>
+<div id="pairInput">
+<button id="pairCamera">Leer QR con la cámara</button>
+<video id="pairVideo" muted playsinline hidden></video>
+<textarea id="pairIn" placeholder="También puedes pegar aquí el texto del otro equipo" aria-label="Mensaje del otro dispositivo"></textarea>
+<button id="pairApply">Continuar</button>
+</div>
+<p id="pairNotice" role="status"></p>
+<button id="pairCancel">Cancelar</button>
+</dialog>
+<div id="screen"></div>
+<noscript>Activa JavaScript para utilizar Business.</noscript>
+</body></html>
