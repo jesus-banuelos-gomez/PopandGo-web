@@ -4,21 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; img-src 'self' blob: data:; media-src 'self' blob:; object-src 'none'; form-action 'none'; base-uri 'none'">
-<meta name="theme-color" content="#123d35">
+<meta name="theme-color" content="#004ffa">
+<link rel="icon" type="image/svg+xml" href="./business/cart.svg">
+<link rel="preload" href="./business/jakarta.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="manifest" href="./business/app.webmanifest">
 <link rel="apple-touch-icon" href="./business/icon-192.png">
 <link rel="stylesheet" href="./business/style.css">
-<title>Pop and Go Business</title>
+<title>pop&amp;go Business</title>
 <script src="./business/views.js"></script>
 <script src="./business/zxing.js"></script>
 <script defer src="./business/install.js"></script>
 <script type="module" src="./business/local.js"></script>
 </head>
 <body>
+<div id="utilities">
 <div id="offline" role="status">Preparando Business para este dispositivo…</div>
 <div id="installPanel" hidden>
-<button id="installApp">Instalar Business</button>
+<button id="installApp"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Instalar<span> Business</span></button>
 <span id="installHelp" hidden>En Edge o Chrome abre el menú y elige instalar la aplicación. En Windows, si no aparece el icono, abre Aplicaciones y selecciona Crear acceso directo en el escritorio. En iPhone usa Compartir → Agregar a inicio.</span>
+</div>
 </div>
 <div id="linkState" hidden></div>
 <dialog id="pairing">

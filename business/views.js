@@ -249,11 +249,11 @@ function encode_char(c) {
   var __output = "";
   function __append(s) { if (s !== undefined && s !== null) __output += s }
   with (locals || {}) {
-    ; __append("<header><div><a href=\"./\" class=\"logo\"><b>p</b> Pop and Go <small>Business</small></a>\n")
+    ; __append("<header><div><a href=\"./\" class=\"logo\" aria-label=\"pop&amp;go Business · Inicio\">\n<img src=\"./business/cart.svg\" alt=\"\" width=\"42\" height=\"42\"><span>pop&amp;go</span><small>Business</small>\n</a>\n<div class=\"mast-tools\">\n")
     ;  if(user){ 
     ; __append("<form method=\"post\" action=\"/salir\"><button>Salir</button></form>")
     ;  } 
-    ; __append("\n</div></header>\n<main>\n<div id=\"alerts\" role=\"alert\"></div>\n")
+    ; __append("\n</div></div></header>\n<main>\n<div id=\"alerts\" role=\"alert\"></div>\n")
     ;  if(success){ 
     ; __append("<p class=\"ok\" role=\"status\">")
     ; __append(escapeFn( success ))

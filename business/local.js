@@ -8,6 +8,7 @@ import {pair,disconnect,linked,send,mobilePay} from './network.js';
 
 const screen=document.querySelector('#screen');
 const status=document.querySelector('#offline');
+const utilities=document.querySelector('#utilities');
 const date=n=>new Date(n).toLocaleString('es-MX');
 const mx=n=>Number(n).toLocaleString('es-MX',{style:'currency',currency:'MXN'});
 const normalizeName=s=>s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().trim().replace(/\s+/g,' ');
@@ -73,6 +74,7 @@ async function render(path=location.href,success=''){
     controller?.abort();
     controller=new AbortController();
     screen.innerHTML=html;
+    screen.querySelector('.mast-tools').prepend(utilities);
     setupPage();
     setupCash();
     if(screen.querySelector('.scan-tools')) setupScanner(controller.signal);

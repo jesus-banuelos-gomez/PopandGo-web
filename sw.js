@@ -1,4 +1,4 @@
-const version="business-2e7a1fbc7cab050b", files=["/business/app.js","/business/app.webmanifest","/business/cash.js","/business/icon-192.png","/business/icon-512.png","/business/install.js","/business/local.js","/business/network.js","/business/operations.js","/business/scanner.js","/business/storage.js","/business/style.css","/index.html","/business/zxing.js","/licenses.txt","/business/examples.js","/business/views.js"];
+const version="business-149584d96a210b2a", files=["/business/app.js","/business/app.webmanifest","/business/cash.js","/business/icon-192.png","/business/icon-512.png","/business/install.js","/business/local.js","/business/network.js","/business/operations.js","/business/scanner.js","/business/storage.js","/business/style.css","/business/cart.svg","/business/store.svg","/index.html","/business/logo.png","/business/jakarta.woff2","/business/zxing.js","/licenses.txt","/business/examples.js","/business/views.js"];
 const base=new URL(self.registration.scope);
 const prefix='pop-business:'+base.pathname+':';
 const cacheName=prefix+version;

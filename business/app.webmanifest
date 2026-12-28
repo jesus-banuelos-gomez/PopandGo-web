@@ -1,5 +1,5 @@
 {
- "name":"Pop and Go Business","short_name":"Pop Business","lang":"es-MX",
- "start_url":"../","scope":"../","display":"standalone","background_color":"#f5f6ef","theme_color":"#123d35",
+ "name":"pop&go Business","short_name":"pop&go","lang":"es-MX",
+ "start_url":"../","scope":"../","display":"standalone","background_color":"#f5f8ff","theme_color":"#004ffa",
  "icons":[{"src":"./icon-192.png","sizes":"192x192","type":"image/png"},{"src":"./icon-512.png","sizes":"512x512","type":"image/png"}]
 }
